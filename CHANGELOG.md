@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.5 — 2026-12-19
+
+- Operations release for coordinated API/web 0.2.5: `rust-version = "1.86"` remains the minimum for `icu_*` 2.2.
+- No decompiler-quality changes vs 0.2.4 (those land in 0.3.0).
+
 ## 0.2.4 — 2026-11-25
 
 - Bound decompilation to the configured timeout across symbolic execution, simplification, and folding. Those stages share one deadline, and trace construction stops at a fixed step budget so a branch-heavy contract truncates instead of exhausting memory (GitHub #18).
